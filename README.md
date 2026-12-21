@@ -1,1 +1,35 @@
 # PBOL_PenambahanNilai_251402001_Yessica-Jaklin
+
+Soal 1
+Warung Kopi Bu Sari
+Bu Sari punya warung kopi kecil di depan kampus. Satu gelas kopi dijual Rp5.000 dan satu gelas teh
+dijual Rp3.000. Bantu Bu Sari membuat program kasir sederhana.
+• Program meminta pengguna memasukkan jumlah kopi dan jumlah teh yang dibeli (gunakan
+Scanner).
+• Hitung total harga dari harga satuan dikali jumlah gelas.
+• Jika total harga minimal Rp50.000, pembeli mendapat diskon 10%. Jika kurang dari itu, tidak ada
+diskon.
+• Tampilkan total harga, jumlah diskon, dan total yang harus dibayar.
+
+
+Soal 2
+Nilai Kuis Andi
+Andi baru selesai mengikuti 5 kuis praktikum dan ingin tahu apakah ia lulus. Nilai kuisnya adalah: 70,
+85, 90, 60, 75. Bantu Andi menghitungnya.
+• Simpan kelima nilai tersebut dalam sebuah array.
+• Gunakan perulangan for untuk menjumlahkan semua nilai, lalu hitung rata-ratanya.
+• Cari juga nilai tertinggi dan nilai terendah dari array tersebut.
+• Jika rata-rata minimal 70, tampilkan status Lulus. Jika kurang, tampilkan Remedial.
+
+
+Soal 3
+Parkir Kampus
+Pak Joko adalah petugas parkir di kampus. Tarif parkir motor: jam pertama Rp3.000, setiap jam
+berikutnya Rp2.000, dan biaya maksimal Rp15.000 per hari. Bantu Pak Joko menghitung biaya
+parkir dengan method.
+• Buat sebuah method hitungBiaya(int jam) yang mengembalikan (return) biaya parkir sesuai
+tarif di atas.
+• Di method main, panggil method tersebut untuk tiga motor yang parkir selama 1 jam, 4 jam, dan 10
+jam.
+• Tampilkan biaya parkir setiap motor, lalu tampilkan juga total pendapatan dari ketiganya.
+• Method tidak boleh disalin tiga kali. Method harus dipanggil berulang dengan jam yang berbeda.
