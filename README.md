@@ -2,18 +2,9 @@
 
 Tugas praktikum **Pemrograman Berorientasi Objek Lanjutan** (pertemuan Penambahan Nilai) menggunakan bahasa Java.
 
-| | |
 |---|---|
 | **Nama** | Yessica Jaklin |
 | **NIM** | 251402001 |
-
-## Daftar Isi
-
-- [Cara Menjalankan](#cara-menjalankan)
-- [Soal 1 - Warung Kopi Bu Sari](#soal-1---warung-kopi-bu-sari)
-- [Soal 2 - Nilai Kuis Andi](#soal-2---nilai-kuis-andi)
-- [Soal 3 - Parkir Kampus](#soal-3---parkir-kampus)
-- [Tambahan di Luar Ketentuan](#tambahan-di-luar-ketentuan)
 
 ## Cara Menjalankan
 
