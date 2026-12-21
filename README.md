@@ -1,11 +1,5 @@
 # PBOL_PenambahanNilai_251402001_Yessica-Jaklin
 
-Tugas praktikum **Pemrograman Berorientasi Objek Lanjutan** (pertemuan Penambahan Nilai) menggunakan bahasa Java.
-
-|---|---|
-| **Nama** | Yessica Jaklin |
-| **NIM** | 251402001 |
-
 ## Cara Menjalankan
 
 Pastikan JDK sudah terpasang, lalu buka terminal di folder repository ini.
